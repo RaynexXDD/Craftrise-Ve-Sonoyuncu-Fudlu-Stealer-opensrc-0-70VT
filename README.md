@@ -24,6 +24,7 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 
 ## kurulum
 [Kurulum videosunu izle](https://streamable.com/jrmc3d)
+
 windows + node 18+ yeter. ilk buildde electron indirir.
 
 token için:
