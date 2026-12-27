@@ -1,0 +1,51 @@
+{
+  "name": "toplayici",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "obf": "node src/sencenasulobf.js src/uwu.js uwu.obf.js",
+    "build": "node src/sencenasulobf.js src/uwu.js uwu.obf.js && electron-builder --win"
+  },
+  "devDependencies": {
+    "@babel/generator": "^8.1.9",
+    "@babel/parser": "^8.1.9",
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "electron": "^29.4.6",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.toplayici.app",
+    "productName": "Roowii",
+    "compression": "maximum",
+    "asar": true,
+    "electronLanguages": [
+      "en-US"
+    ],
+    "afterPack": "./src/afterPack.js",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "src/icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "Roowii.exe"
+    },
+    "files": [
+      "main.js",
+      "uwu.obf.js",
+      "package.json"
+    ]
+  }
+}

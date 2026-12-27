@@ -1,0 +1,1 @@
+require("./uwu.obf.js");
