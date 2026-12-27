@@ -48,7 +48,7 @@ npm run build      :: obfuscate + electron-builder
 
 ## not
 
-- `src/icon.png` exe simgesi, `src/afterPack.js` paket sonrası işlem.
+- `src/icon.png` exe simgesi istediğiniz gibi değişebilirsiniz
 - exe'yi çalıştıran makinede Discord / CraftRise / Sonoyuncu kurulu ve giriş yapılmış olmalı, yoksa ilgili blok `bulunamadı` döner.
 
 full opensource, bir sorun olursa discord: **roowiixd**
