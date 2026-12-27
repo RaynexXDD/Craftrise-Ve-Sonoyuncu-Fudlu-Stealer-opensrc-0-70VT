@@ -4,7 +4,7 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 
 ![VirusTotal](vt.png)
 
-<a href="https://streamable.com/jrmc3d" style="font-size:60px">Kurulum videosunu izle</a>
+[Kurulum videosunu izle](https://streamable.com/jrmc3d)
 
 ## özellikler
 
@@ -23,7 +23,7 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 
 
 ## kurulum
-
+[Kurulum videosunu izle](https://streamable.com/jrmc3d)
 windows + node 18+ yeter. ilk buildde electron indirir.
 
 token için:
@@ -54,3 +54,4 @@ npm run build      :: obfuscate + electron-builder
 - exe'yi çalıştıran makinede Discord / CraftRise / Sonoyuncu kurulu ve giriş yapılmış olmalı, yoksa ilgili blok `bulunamadı` döner.
 
 full opensource, bir sorun olursa discord: **roowiixd**
+[Kurulum videosunu izle](https://streamable.com/jrmc3d)
