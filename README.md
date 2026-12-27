@@ -19,9 +19,6 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 - **Electron + portable exe** — tek `.exe` olarak derlenir, çalıştıktan sonra sessizce kapanır.
 - **Obfuscation** — `src/uwu.js` derlenmeden önce `sencenasulobf.js` ile obfuscate edilir.
 
-## ekran görüntüsü
-
-`vt.png` — VirusTotal tarama sonucu. Repo kökünde duruyor, README başında gösteriliyor.
 
 ## kurulum
 
