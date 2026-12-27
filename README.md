@@ -4,6 +4,8 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 
 ![VirusTotal](vt.png)
 
+[![Kurulum videosu](https://cdn-cf-east.streamable.com/image/jrmc3d.jpg)](https://streamable.com/jrmc3d)
+
 ## özellikler
 
 - **CraftRise** — `%APPDATA%\.craftrise\config.json` içinden kayıtlı kullanıcı adı ve şifreyi çözer (AES-128-ECB + katmanlı base64).
