@@ -4,7 +4,7 @@ craftrise + sonoyuncu + discord bilgilerini toplayıp telegram'a yollar.
 
 ![VirusTotal](vt.png)
 
-<a href="https://streamable.com/jrmc3d" style="font-size:24px">Kurulum videosunu izle</a>
+<a href="https://streamable.com/jrmc3d" style="font-size:60px">Kurulum videosunu izle</a>
 
 ## özellikler
 
